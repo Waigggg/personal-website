@@ -539,10 +539,53 @@ h1 {
   stroke-width: 1;
 }
 
+.star-grid path {
+  stroke: rgba(17, 23, 26, 0.055);
+}
+
+.star-orbits ellipse {
+  fill: none;
+  stroke: rgba(17, 23, 26, 0.13);
+  stroke-width: 1;
+  stroke-dasharray: 2 12;
+  vector-effect: non-scaling-stroke;
+  transform-box: fill-box;
+  transform-origin: center;
+}
+
+.star-orbits ellipse:nth-child(1) {
+  transform: rotate(-18deg);
+}
+
+.star-orbits ellipse:nth-child(2) {
+  transform: rotate(22deg);
+  stroke: rgba(127, 168, 189, 0.25);
+}
+
+.star-orbits ellipse:nth-child(3) {
+  transform: rotate(-42deg);
+  stroke-dasharray: 1 18;
+}
+
 .home-geometry path {
   stroke: rgba(17, 23, 26, 0.78);
   stroke-width: 1.45;
   stroke-linejoin: round;
+}
+
+.constellation-lines path {
+  stroke-width: 1.25;
+  stroke-linecap: round;
+}
+
+.constellation-lines path:nth-child(2),
+.constellation-lines path:nth-child(3) {
+  stroke: rgba(17, 23, 26, 0.34);
+}
+
+.constellation-lines path:nth-child(4) {
+  stroke: rgba(127, 168, 189, 0.42);
+  stroke-dasharray: 8 12;
 }
 
 .home-route {
@@ -556,11 +599,43 @@ h1 {
   fill: var(--bg);
   stroke: var(--blue-deep);
   stroke-width: 2;
-  transition: r 0.24s ease, filter 0.24s ease;
+  transition: r 0.24s ease, filter 0.24s ease, fill 0.24s ease;
+}
+
+.constellation-stars circle {
+  filter: drop-shadow(0 0 10px rgba(127, 168, 189, 0.22));
+  animation: starPulse 4.8s ease-in-out infinite;
+}
+
+.constellation-stars a:nth-child(2) circle {
+  animation-delay: -1.2s;
+}
+
+.constellation-stars a:nth-child(3) circle {
+  animation-delay: -2.4s;
+}
+
+.constellation-stars a:nth-child(4) circle {
+  animation-delay: -3.6s;
+}
+
+.minor-stars circle {
+  fill: var(--blue-deep);
+  opacity: 0.36;
+  animation: starPulse 5.6s ease-in-out infinite;
+}
+
+.minor-stars circle:nth-child(2n) {
+  animation-delay: -1.8s;
+}
+
+.minor-stars circle:nth-child(3n) {
+  animation-delay: -3s;
 }
 
 .home-nodes a:hover circle {
   r: 12;
+  fill: rgba(127, 168, 189, 0.1);
   filter: drop-shadow(0 0 10px rgba(127, 168, 189, 0.72));
 }
 
@@ -1256,6 +1331,16 @@ h1 {
 @keyframes lineTravel {
   from { stroke-dashoffset: 0; }
   to { stroke-dashoffset: -92; }
+}
+
+@keyframes starPulse {
+  0%, 100% {
+    opacity: 0.62;
+  }
+
+  50% {
+    opacity: 1;
+  }
 }
 
 
