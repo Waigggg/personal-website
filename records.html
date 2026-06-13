@@ -1,0 +1,37 @@
+<!doctype html>
+<html lang="zh-CN">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <title>二号旅人 | 月份记录</title>
+    <meta name="description" content="二号旅人从 2026 年 1 月开始的月份记录。" />
+    <link rel="stylesheet" href="styles.css" />
+  </head>
+  <body data-page="records">
+    <div class="cursor-point" aria-hidden="true"></div>
+    <div class="site-grid" aria-hidden="true"></div>
+    <header data-header></header>
+    <main class="page page-records">
+      <section class="page-intro">
+        <span class="section-number">01</span>
+        <h1>月份记录</h1>
+        <p>不是横向时间表。月份沿一条从远处曲折靠近的线移动，滚动鼠标可以前后推进。</p>
+      </section>
+      <section class="timeline-stage" aria-label="透视月份时间线">
+        <svg class="timeline-path" viewBox="0 0 1200 660" aria-hidden="true">
+          <path d="M1040 94 C872 120 916 210 732 232 C540 254 562 342 392 372 C246 398 190 472 92 520" />
+          <path class="path-strong" d="M1040 94 C872 120 916 210 732 232 C540 254 562 342 392 372 C246 398 190 472 92 520" />
+        </svg>
+        <div class="timeline-nodes" data-timeline-nodes></div>
+        <aside class="record-panel" data-record-panel></aside>
+        <div class="timeline-controls">
+          <button data-step="-1" aria-label="查看更新月份">近</button>
+          <button data-step="1" aria-label="查看更早月份">远</button>
+        </div>
+      </section>
+    </main>
+    <footer data-footer></footer>
+    <div class="toast" data-toast role="status" aria-live="polite"></div>
+    <script type="module" src="scripts/records.js"></script>
+  </body>
+</html>

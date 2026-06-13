@@ -1,0 +1,25 @@
+{
+  "codeName": "二号旅人",
+  "tagline": "记录从 2026 年开始的生活、成长和正在发生的事",
+  "since": "2026.01",
+  "coord": "N 31°13' / E 121°28'",
+  "location": "中国 · 上海",
+  "nav": [
+    { "id": "home", "label": "首页", "href": "index.html", "num": "00" },
+    { "id": "records", "label": "月份记录", "href": "records.html", "num": "01" },
+    { "id": "gallery", "label": "图片连廊", "href": "gallery.html", "num": "02" },
+    { "id": "works", "label": "作品", "href": "works.html", "num": "03" },
+    { "id": "about", "label": "关于", "href": "about.html", "num": "04" }
+  ],
+  "contacts": [
+    { "label": "微信", "value": "No.2Traveler", "action": "copy" },
+    { "label": "邮箱", "value": "hello@no2traveler.com", "action": "copy" },
+    { "label": "GitHub", "value": "https://github.com/no2traveler", "action": "link" },
+    { "label": "小红书", "value": "https://www.xiaohongshu.com/", "action": "link" }
+  ],
+  "profile": {
+    "status": "记录 / 学习 / 创作 / 实践",
+    "resume": "中文结构化版本，后续补充",
+    "keywords": ["旅人", "坐标", "月份", "线条", "档案"]
+  }
+}

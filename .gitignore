@@ -1,0 +1,34 @@
+# macOS / editor noise
+.DS_Store
+*.swp
+*.swo
+
+# Logs
+*.log
+npm-debug.log*
+yarn-debug.log*
+yarn-error.log*
+pnpm-debug.log*
+
+# Dependencies / package manager output
+node_modules/
+.pnpm-store/
+
+# Build and cache output
+dist/
+build/
+.cache/
+.parcel-cache/
+.vite/
+.next/
+coverage/
+
+# Local env files
+.env
+.env.*
+
+# QA / generated preview artifacts
+screenshots/
+assets/concept-linework.png
+*.tmp
+*.temp

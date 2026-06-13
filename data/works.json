@@ -1,0 +1,30 @@
+[
+  {
+    "num": "01",
+    "title": "QuietFlow",
+    "body": "专注模式与时间管理工具，把待办、时间块和复盘整理成轻量节奏。",
+    "meta": "Web / Productivity",
+    "status": "Prototype"
+  },
+  {
+    "num": "02",
+    "title": "Waynote",
+    "body": "旅行与日记的记录应用，用地点和月份把片段重新串起来。",
+    "meta": "iOS / SwiftUI",
+    "status": "Draft"
+  },
+  {
+    "num": "03",
+    "title": "LightLog",
+    "body": "极简日志与情绪追踪，尽量减少输入成本，让记录可以持续。",
+    "meta": "Web / Minimal",
+    "status": "Exploring"
+  },
+  {
+    "num": "04",
+    "title": "PicPack",
+    "body": "图片整理与打包工具，服务于朋友圈素材、作品过程和个人归档。",
+    "meta": "macOS / Utility",
+    "status": "Idea"
+  }
+]
