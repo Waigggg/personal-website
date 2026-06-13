@@ -1,10 +1,18 @@
 import { initChrome, renderContacts, escapeHTML } from "./components.js";
 
 const site = await initChrome("home");
+renderHeroCopy(site);
 renderContacts(site, document.querySelector("[data-contact-points]"));
 renderHomeSpace();
 renderPortals(site);
 initFlowCanvas();
+
+function renderHeroCopy(site) {
+  const line = document.querySelector("[data-hero-line]");
+  const signal = document.querySelector("[data-hero-signal]");
+  line.textContent = site.tagline;
+  signal.textContent = site.currentSignal;
+}
 
 function renderHomeSpace() {
   const target = document.querySelector("[data-home-space]");
